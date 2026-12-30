@@ -22,5 +22,5 @@
 
 ##### What I'm working on
 
-- _(Early 2027)_ mapped.gg, a multi-game platform that takes the idea behind Apex Outlands to a whole library of games
+<!-- - _(Early 2027)_ mapped.gg, a multi-game platform that takes the idea behind Apex Outlands to a whole library of games -->
 - _(TBD 2027)_ Echocast, a Spotify-style website for the Tom Clancy's The Division franchise
