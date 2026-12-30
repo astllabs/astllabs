@@ -22,4 +22,4 @@
 
 ##### What I'm working on
 
-- _(TBD 2026)_ Echocast, a Spotify-style website for the Tom Clancy's The Division franchise
+- _(TBD 2027)_ Echocast, a Spotify-style website for the Tom Clancy's The Division franchise
