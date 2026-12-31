@@ -12,7 +12,7 @@
 ##### What I've done
 
 <!-- - _(July 2026)_ Apex Outlands, a GeoGuessr-style platform for Apex Legends and Titanfall 2 ([website here](https://apexoutlands.net)) --->
-- _(November 2026)_ Apex Outlands, a GeoGuessr-style platform for Apex Legends and Titanfall 2, with 3M+ social media views, played by some of the biggest Apex players and partnered with [Venatus](https://www.venatus.com) ([website here](https://apexoutlands.net))
+- _(November 2026)_ Apex Outlands, a GeoGuessr-style platform for Apex Legends and Titanfall 2, with 3M+ social media views, played by some of the biggest Apex players ([website here](https://apexoutlands.net))
 - _(April 2026)_ My Bachelor's dissertation, titled "Automated Panoramic Mapping of Virtual Worlds with a GeoGuessr-Style Platform for Apex Legends" and supervised by [Dr Greg Watson](https://warwick.ac.uk/fac/sci/dcs/people/greg_watson/) and [Dr Alex Dixon](https://warwick.ac.uk/fac/sci/dcs/people/alex_dixon/)  ([dissertation here](https://github.com/astllabs/uow-diss/blob/main/dissertation.pdf), [presentation here](https://github.com/astllabs/uow-diss/blob/main/presentation.pdf))
 - _(January 2026)_ A high performance automation tool I built for use in my undergrad dissertation to generate panoramic datasets for moddable games ([video here](https://youtu.be/xw8YxU5UKCs?si=kfRcpjhpI1sr4ELR))
 - _(September 2025)_ A society website for Warwick Esports ([website here](https://warwickesports.com))
